@@ -14,12 +14,14 @@
   <meta property="og:title" content="PrimeXWeb — Bespoke Web Architecture &amp; Design" />
   <meta property="og:description" content="Editorial, non-template websites built from scratch for creators and businesses. Zero monthly hosting fees. Starting at ₹499." />
   <meta property="og:url" content="https://primexweb.pages.dev/" />
+  <meta property="og:image" content="https://primexweb.pages.dev/og-preview.svg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://primexweb.pages.dev/og-preview.svg" />
 
   <!-- Custom SVG Favicon (White & Brushed Gold) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF8F3'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23B8893A' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23181715'%3EP%3Ctspan fill='%23B8893A'%3EX%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
 
-  <!-- Fonts -->
+  <!-- Editorial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -73,7 +75,7 @@
       background-size: 18px 18px;
     }
     .gold-rule {
-      background: linear-gradient(90deg, rgba(184,137,58,0.1), rgba(184,137,58,0.6), rgba(184,137,58,0.1));
+      background: linear-gradient(90deg, rgba(184,137,58,0.1), rgba(184,137,58,0.65), rgba(184,137,58,0.1));
       height: 1px;
     }
     .btn-gold {
@@ -125,7 +127,7 @@
   <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-line">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
       <a href="/" class="flex items-center gap-3" aria-label="PrimeXWeb Home">
-        <span class="w-9 h-9 rounded-lg border border-gold bg-white flex items-center justify-center font-serif font-bold text-xl tracking-tight shadow-2xs">
+        <span class="w-9 h-9 rounded-lg border border-gold bg-white flex items-center justify-center font-serif font-bold text-xl tracking-tight">
           P<span class="text-gold">X</span>
         </span>
         <div>
@@ -142,13 +144,13 @@
         <a href="#showcase" class="hover:text-ink transition-colors">Live Showcase</a>
         <a href="#difference" class="hover:text-ink transition-colors">Why PrimeXWeb</a>
         <a href="#packages" class="hover:text-ink transition-colors">Packages (₹)</a>
-        <a href="#estimator" class="hover:text-ink transition-colors">Cost Estimator</a>
+        <a href="#estimator" class="hover:text-ink transition-colors">Quote Calculator</a>
         <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
         <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
-           aria-label="Instagram"
+           aria-label="Instagram (@lov.athu_18)"
            class="btn-outline w-10 h-10 rounded-full inline-flex items-center justify-center">
           <i data-lucide="instagram" class="w-4 h-4 text-gold"></i>
         </a>
@@ -169,7 +171,7 @@
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-gold/50 bg-white mb-8">
             <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
             <span class="font-mono text-[11px] uppercase tracking-widest text-ink">
-              PrimeXWeb // Starter Launch Edition — Taking New Projects
+              PrimeXWeb // Starter Launch Edition — Open for Bookings
             </span>
           </div>
 
@@ -178,7 +180,7 @@
           </h1>
 
           <p class="text-base sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
-            We design, engineer, and deploy ultra-fast static websites for Indian brands, creators, coaches, and local businesses. Warm bespoke aesthetics, zero monthly hosting fees, and direct builder access.
+            We design, engineer, and deploy ultra-fast static websites for Indian brands, creators, coaches, and local businesses. Warm bespoke aesthetics, free edge hosting, and direct builder access.
           </p>
 
           <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -189,7 +191,7 @@
             </a>
             <a href="#showcase"
                class="btn-outline px-8 py-4 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[52px] bg-white">
-              <span>Explore Interactive Demos</span>
+              <span>Inspect Live Demos</span>
               <i data-lucide="arrow-down" class="w-4 h-4 text-gold"></i>
             </a>
           </div>
@@ -197,23 +199,23 @@
 
         <!-- Editorial Studio Spec Card -->
         <div class="lg:col-span-4" data-aos="fade-up" data-aos-delay="150">
-          <div class="bg-white border border-line rounded-2xl p-7 shadow-2xs">
+          <div class="bg-white border border-line rounded-2xl p-7">
             <div class="flex items-center justify-between border-b border-line pb-4 mb-5">
               <span class="font-mono text-xs uppercase tracking-widest text-gold">Studio Index</span>
               <span class="font-mono text-xs text-muted">EST. 2026</span>
             </div>
             <dl class="space-y-4 text-sm">
               <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
-                <dt class="text-muted">Starter Packages</dt>
+                <dt class="text-muted">Design Packages</dt>
                 <dd class="font-serif text-xl font-semibold">₹499 – ₹2,999+</dd>
               </div>
               <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
-                <dt class="text-muted">First Preview</dt>
+                <dt class="text-muted">First Live Preview</dt>
                 <dd class="font-serif text-xl font-semibold">24 – 48 Hours</dd>
               </div>
               <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
-                <dt class="text-muted">Edge Hosting &amp; SSL</dt>
-                <dd class="font-serif text-xl font-semibold">Free Forever</dd>
+                <dt class="text-muted">Hosting &amp; SSL</dt>
+                <dd class="font-serif text-xl font-semibold">₹0 / Month</dd>
               </div>
               <div class="flex justify-between items-baseline">
                 <dt class="text-muted">Direct Desk</dt>
@@ -238,7 +240,7 @@
         <span class="text-gold">✦</span>
         <span>SEO &amp; Social Preview Ready</span>
         <span class="text-gold">✦</span>
-        <span>Custom Domain Support</span>
+        <span>.in &amp; .com Domain Support</span>
         <span class="text-gold">✦</span>
         <!-- Duplicate for seamless loop -->
         <span>Editorial Typography</span>
@@ -251,7 +253,7 @@
         <span class="text-gold">✦</span>
         <span>SEO &amp; Social Preview Ready</span>
         <span class="text-gold">✦</span>
-        <span>Custom Domain Support</span>
+        <span>.in &amp; .com Domain Support</span>
         <span class="text-gold">✦</span>
       </div>
     </div>
@@ -262,11 +264,11 @@
         <div>
           <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 01 // INTERACTIVE SHOWCASE ]</p>
           <h2 class="font-serif text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">
-            Inspect live layout concepts.
+            Test real live layout concepts.
           </h2>
         </div>
         <p class="text-sm sm:text-base text-muted max-w-md">
-          Switch between three real website directions and toggle Desktop or Mobile view to see how your brand looks before you even order.
+          Switch between three working starter websites, toggle Desktop or Mobile view, or open each live demo page directly in a new tab.
         </p>
       </div>
 
@@ -299,16 +301,20 @@
       <div class="bg-alabaster/70 border border-line rounded-3xl p-4 sm:p-8 flex justify-center" data-aos="fade-up">
         <div id="demo-frame" class="w-full transition-all duration-500 bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
           <!-- Browser Chrome -->
-          <div class="px-4 py-3 bg-ivory border-b border-line flex items-center justify-between">
-            <div class="flex items-center gap-1.5">
+          <div class="px-4 py-3 bg-ivory border-b border-line flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5 shrink-0">
               <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
               <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
               <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
             </div>
-            <span id="demo-address" class="font-mono text-xs text-muted bg-white px-3 py-1 rounded border border-line">
-              https://aarav-creates.pages.dev
+            <span id="demo-address" class="font-mono text-xs text-muted bg-white px-3 py-1 rounded border border-line truncate">
+              primexweb.pages.dev/demo-creator.html
             </span>
-            <span class="font-mono text-[10px] uppercase tracking-wider text-gold hidden sm:inline">Live Preview</span>
+            <a id="demo-open-link" href="/demo-creator.html" target="_blank" rel="noopener noreferrer"
+               class="font-mono text-[11px] uppercase tracking-wider text-goldDark hover:underline inline-flex items-center gap-1 shrink-0">
+              <span>Full Page</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
           </div>
 
           <!-- Rendered Mini-Website Inside Frame -->
@@ -360,9 +366,9 @@
                 <td class="py-4 px-6 text-muted">Heavy scripts that lag on 4G connections</td>
               </tr>
               <tr>
-                <td class="py-4 px-6 font-medium">Code Ownership</td>
-                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">100% yours (Full GitHub &amp; source files)</td>
-                <td class="py-4 px-6 text-muted">Locked inside platform subscriptions</td>
+                <td class="py-4 px-6 font-medium">Domain Flexibility</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">Free <code class="font-mono text-xs">.pages.dev</code> included; <code class="font-mono text-xs">.in</code> / <code class="font-mono text-xs">.com</code> optional</td>
+                <td class="py-4 px-6 text-muted">Forced paid plans just to connect a domain</td>
               </tr>
               <tr>
                 <td class="py-4 px-6 font-medium">Launch Hygiene</td>
@@ -387,7 +393,7 @@
           </h2>
         </div>
         <span class="font-mono text-xs px-3.5 py-2 rounded-full bg-gold/15 text-goldDark self-start md:self-auto">
-          One-Time Payment • No Hidden Subscriptions
+          Free .pages.dev Included • Custom .in / .com Optional
         </span>
       </div>
 
@@ -403,10 +409,10 @@
             <p class="text-sm text-muted mb-6">A refined single-page identity hub for Instagram creators, gamers, and Telegram admins.</p>
             <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
               <span class="font-serif text-5xl font-bold text-ink">₹499</span>
-              <span class="text-xs text-muted">one-time</span>
+              <span class="text-xs text-muted">one-time build</span>
             </div>
             <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
-              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom profile layout + social, channel &amp; UPI/booking links</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom profile layout + social, channel &amp; booking links</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom SVG favicon &amp; mobile-first responsive styling</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Free HTTPS hosting on <code class="font-mono text-xs">.pages.dev</code></span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>1 round of text/link edits</span></li>
@@ -430,12 +436,12 @@
             <p class="text-sm text-muted mb-6">Complete editorial showcase for local businesses, cafés, clinics, and freelancers.</p>
             <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
               <span class="font-serif text-5xl font-bold text-ink">₹1,499</span>
-              <span class="text-xs text-muted">one-time</span>
+              <span class="text-xs text-muted">one-time build</span>
             </div>
             <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Full multi-section page (Hero, Services/Menu, Gallery, FAQ, CTA)</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Smooth scroll choreography &amp; bespoke color/font pairing</span></li>
-              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Direct WhatsApp, Telegram, Instagram &amp; Google Maps buttons</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Direct Telegram, Instagram &amp; Google Maps buttons</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>SEO meta tags, social share card &amp; 2 revision rounds</span></li>
             </ul>
           </div>
@@ -457,13 +463,13 @@
             <p class="text-sm text-muted mb-6">Complete brand architecture with dedicated pages and launch compliance.</p>
             <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
               <span class="font-serif text-5xl font-bold text-ink">₹2,999</span>
-              <span class="text-xs text-muted">starting</span>
+              <span class="text-xs text-muted">starting build</span>
             </div>
             <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Up to 4 custom pages (Home, Services/Work, About, Contact)</span></li>
               <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Privacy Policy, Terms, Custom 404, Sitemap &amp; Robots.txt</span></li>
-              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom <code class="font-mono text-xs">.in</code> / <code class="font-mono text-xs">.com</code> domain DNS setup assistance</span></li>
-              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Full GitHub repository &amp; source code handover</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Free <code class="font-mono text-xs">.pages.dev</code> or custom <code class="font-mono text-xs">.in</code>/<code class="font-mono text-xs">.com</code> domain setup</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Full source code handover</span></li>
             </ul>
           </div>
           <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20to%20discuss%20Package%2003%20(Full%20Multi-Page%20Site%20-%20%E2%82%B92,999)."
@@ -477,22 +483,24 @@
 
     <div class="gold-rule max-w-7xl mx-auto"></div>
 
-    <!-- 05. Interactive Project Cost Estimator -->
+    <!-- 05. Interactive Project & Domain Cost Estimator -->
     <section id="estimator" class="py-20 sm:py-28 px-5 sm:px-8 max-w-7xl mx-auto">
       <div class="bg-white border border-line rounded-3xl p-7 sm:p-12" data-aos="fade-up">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-7">
-            <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 04 // INSTANT QUOTE BUILDER ]</p>
-            <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em] mb-3">
-              Estimate your website in seconds.
-            </h2>
-            <p class="text-sm text-muted mb-8">
-              Choose your base package and optional extras to generate a ready-to-send inquiry directly to Telegram.
-            </p>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 space-y-7">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 04 // INSTANT QUOTE &amp; DOMAIN CALCULATOR ]</p>
+              <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em] mb-3">
+                Configure your website &amp; domain.
+              </h2>
+              <p class="text-sm text-muted">
+                Every build includes a free <code class="font-mono text-xs">.pages.dev</code> link. Want your own <code class="font-mono text-xs">.in</code> or <code class="font-mono text-xs">.com</code> domain? Select it below for transparent 1-year registration + setup pricing.
+              </p>
+            </div>
 
-            <!-- Base Plan Selector -->
-            <div class="mb-6">
-              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">1. Select Base Package</label>
+            <!-- Step 1: Base Plan -->
+            <div>
+              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">1. Select Website Package</label>
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <button type="button" onclick="setBase(499, 'Creator & Link Hub')" class="est-base p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-price="499">
                   <span class="font-serif text-lg font-semibold block">Creator Hub</span>
@@ -509,27 +517,58 @@
               </div>
             </div>
 
-            <!-- Optional Add-ons -->
+            <!-- Step 2: Domain Choice -->
             <div>
-              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">2. Optional Add-Ons</label>
+              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">2. Choose Domain Option</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <button type="button" onclick="setDomain(0, 'Free .pages.dev Link')" class="est-dom p-3.5 rounded-xl border-2 border-gold bg-ivory text-left transition-all" data-dprice="0">
+                  <div class="flex justify-between items-center">
+                    <span class="font-semibold">Free <code class="font-mono text-xs">.pages.dev</code> Link</span>
+                    <span class="font-mono text-xs text-goldDark">₹0</span>
+                  </div>
+                  <span class="text-xs text-muted block mt-1">Fast HTTPS link included free</span>
+                </button>
+
+                <button type="button" onclick="setDomain(1199, '.in Domain (1 Year + Setup)')" class="est-dom p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-dprice="1199">
+                  <div class="flex justify-between items-center">
+                    <span class="font-semibold">Custom <code class="font-mono text-xs">.in</code> Domain</span>
+                    <span class="font-mono text-xs text-goldDark">+₹1,199</span>
+                  </div>
+                  <span class="text-xs text-muted block mt-1">1-year registration + full DNS setup</span>
+                </button>
+
+                <button type="button" onclick="setDomain(1599, '.com Domain (1 Year + Setup)')" class="est-dom p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-dprice="1599">
+                  <div class="flex justify-between items-center">
+                    <span class="font-semibold">Custom <code class="font-mono text-xs">.com</code> Domain</span>
+                    <span class="font-mono text-xs text-goldDark">+₹1,599</span>
+                  </div>
+                  <span class="text-xs text-muted block mt-1">1-year global registration + DNS setup</span>
+                </button>
+
+                <button type="button" onclick="setDomain(299, 'Connect Existing Domain')" class="est-dom p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-dprice="299">
+                  <div class="flex justify-between items-center">
+                    <span class="font-semibold">I Already Own a Domain</span>
+                    <span class="font-mono text-xs text-goldDark">+₹299</span>
+                  </div>
+                  <span class="text-xs text-muted block mt-1">Cloudflare DNS &amp; SSL connection</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 3: Optional Extras -->
+            <div>
+              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">3. Optional Extras</label>
               <div class="space-y-2.5 text-sm">
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
                   <span class="flex items-center gap-3">
-                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="299" data-name="Custom Domain DNS Setup" onchange="updateEstimate()" />
-                    <span>Custom Domain (<code class="font-mono text-xs">.in/.com</code>) Connection Setup</span>
+                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="299" data-name="Google Business Profile Setup" onchange="updateEstimate()" />
+                    <span>Google Business Profile &amp; Local Maps SEO Setup</span>
                   </span>
                   <span class="font-mono text-xs text-muted">+₹299</span>
                 </label>
                 <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
                   <span class="flex items-center gap-3">
-                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="299" data-name="Google Business Profile Optimization" onchange="updateEstimate()" />
-                    <span>Google Business Profile &amp; Local SEO Setup</span>
-                  </span>
-                  <span class="font-mono text-xs text-muted">+₹299</span>
-                </label>
-                <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
-                  <span class="flex items-center gap-3">
-                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="399" data-name="Priority 24-Hour Express Delivery" onchange="updateEstimate()" />
+                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="399" data-name="Priority 24h Delivery" onchange="updateEstimate()" />
                     <span>Priority 24-Hour Express Delivery</span>
                   </span>
                   <span class="font-mono text-xs text-muted">+₹399</span>
@@ -538,22 +577,29 @@
             </div>
           </div>
 
-          <!-- Summary Box -->
-          <div class="lg:col-span-5 bg-alabaster border border-gold/40 rounded-2xl p-7">
-            <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">Estimated Total</p>
+          <!-- Sticky Summary Card -->
+          <div class="lg:col-span-5 bg-alabaster border border-gold/40 rounded-2xl p-7 lg:sticky lg:top-28">
+            <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">Estimated Project Total</p>
             <div class="flex items-baseline gap-2 mb-4">
               <span id="est-total" class="font-serif text-5xl sm:text-6xl font-bold text-ink">₹1,499</span>
-              <span class="text-xs text-muted">one-time</span>
+              <span class="text-xs text-muted">INR</span>
             </div>
             <p id="est-summary" class="text-xs text-muted leading-relaxed mb-6 pb-6 border-b border-line">
-              Selected: Business Landing Page • Free Cloudflare Pages hosting &amp; SSL included.
+              Package: Business Landing Page • Domain: Free .pages.dev Link • Cloudflare SSL included.
             </p>
-            <a id="est-cta" href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20estimated%20a%20project%3A%20Business%20Landing%20Page%20(Total%3A%20%E2%82%B91,499)."
-               target="_blank" rel="noopener noreferrer"
-               class="btn-gold w-full py-4 rounded-xl text-sm font-medium inline-flex items-center justify-center gap-2">
-              <i data-lucide="send" class="w-4 h-4 text-gold"></i>
-              <span>Send This Quote on Telegram</span>
-            </a>
+            <div class="space-y-2.5">
+              <a id="est-cta" href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20Quote%3A%20Business%20Landing%20Page%20%2B%20Free%20.pages.dev%20Link%20(Total%3A%20%E2%82%B91,499)."
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-gold w-full py-4 rounded-xl text-sm font-medium inline-flex items-center justify-center gap-2">
+                <i data-lucide="send" class="w-4 h-4 text-gold"></i>
+                <span>Send Quote on Telegram</span>
+              </a>
+              <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
+                 class="btn-outline w-full py-3 rounded-xl text-xs font-medium inline-flex items-center justify-center gap-2 bg-white">
+                <i data-lucide="instagram" class="w-3.5 h-3.5 text-gold"></i>
+                <span>Or DM @lov.athu_18 on Instagram</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -583,11 +629,11 @@
 
         <details class="group bg-white border border-line rounded-2xl p-6 open:border-gold">
           <summary class="flex items-center justify-between cursor-pointer font-serif text-xl sm:text-2xl font-semibold">
-            <span>Can I connect my own .in or .com domain later?</span>
+            <span>How do .in and .com domains work?</span>
             <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
           </summary>
           <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
-            Yes. You can launch free on <code class="font-mono text-xs">.pages.dev</code> today and connect any custom <code class="font-mono text-xs">.in</code> or <code class="font-mono text-xs">.com</code> domain whenever you are ready—without rebuilding your site.
+            A free <code class="font-mono text-xs">.pages.dev</code> address is included in every package. If you want a custom <code class="font-mono text-xs">.in</code> (+₹1,199/yr) or <code class="font-mono text-xs">.com</code> (+₹1,599/yr) domain, we register and configure it for your first year (standard yearly domain renewals apply after Year 1).
           </p>
         </details>
 
@@ -597,7 +643,7 @@
             <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
           </summary>
           <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
-            Just DM your business or brand name, a short description of what you offer, your prices/services (if any), and your contact links (WhatsApp, Instagram, Telegram, or location) to <strong>@PrimeXAtharva</strong>.
+            Just DM your business or brand name, a short description of what you offer, your prices/services (if any), and your contact links (Instagram, Telegram, phone, or location) to <strong>@PrimeXAtharva</strong>.
           </p>
         </details>
 
@@ -607,7 +653,7 @@
             <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
           </summary>
           <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
-            Yes. Every package includes full ownership of your clean HTML, CSS, and JavaScript files so you are never locked in.
+            Yes. Every package includes full ownership of your clean HTML, CSS, and JavaScript files so you are never locked into a platform.
           </p>
         </details>
       </div>
@@ -658,12 +704,12 @@
         </div>
 
         <div class="md:col-span-4">
-          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">Navigation</p>
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">Live Demos &amp; Links</p>
           <ul class="space-y-2 text-sm text-muted">
-            <li><a href="#showcase" class="hover:text-ink">Interactive Showcase</a></li>
-            <li><a href="#difference" class="hover:text-ink">Why PrimeXWeb</a></li>
-            <li><a href="#packages" class="hover:text-ink">Starter Packages (₹)</a></li>
-            <li><a href="#estimator" class="hover:text-ink">Quote Estimator</a></li>
+            <li><a href="/demo-creator.html" target="_blank" class="hover:text-ink">Demo 01: Creator &amp; Bio Hub</a></li>
+            <li><a href="/demo-cafe.html" target="_blank" class="hover:text-ink">Demo 02: Saffron &amp; Stone Café</a></li>
+            <li><a href="/demo-studio.html" target="_blank" class="hover:text-ink">Demo 03: Verve Mentorship</a></li>
+            <li><a href="#estimator" class="hover:text-ink">Quote &amp; Domain Calculator</a></li>
           </ul>
         </div>
 
@@ -680,7 +726,7 @@
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
         <p>© 2026 PrimeXWeb. All rights reserved.</p>
-        <p class="font-mono text-[11px]">Built clean • Hosted on Global Edge</p>
+        <p class="font-mono text-[11px]">Built clean • Hosted on Cloudflare Edge</p>
       </div>
     </div>
   </footer>
@@ -700,7 +746,8 @@
     // Interactive Mini-Websites inside Showcase Frame
     const demos = {
       creator: {
-        url: 'https://aarav-creates.pages.dev',
+        url: 'primexweb.pages.dev/demo-creator.html',
+        href: '/demo-creator.html',
         html: `
           <div class="max-w-3xl mx-auto">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
@@ -709,8 +756,11 @@
                 <h3 class="font-serif text-3xl font-semibold mt-1">Aarav Verma</h3>
                 <p class="text-xs text-muted mt-1">Minimalist desk setups, mobile photography &amp; honest tech reviews.</p>
               </div>
-              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Creator%20site%20like%20Aarav%20Verma's%20demo." target="_blank" rel="noopener noreferrer"
-                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹499)</a>
+              <div class="flex items-center gap-2 self-start">
+                <a href="/demo-creator.html" target="_blank" class="btn-outline px-3.5 py-2 rounded-full text-xs font-medium bg-white">Open Full Demo ↗</a>
+                <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Creator%20site%20like%20Demo%2001." target="_blank" rel="noopener noreferrer"
+                   class="btn-gold px-4 py-2 rounded-full text-xs font-medium">Order (₹499)</a>
+              </div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
               <div class="bg-white border border-line p-4 rounded-xl">
@@ -732,7 +782,8 @@
           </div>`
       },
       cafe: {
-        url: 'https://saffron-stone.pages.dev',
+        url: 'primexweb.pages.dev/demo-cafe.html',
+        href: '/demo-cafe.html',
         html: `
           <div class="max-w-3xl mx-auto">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
@@ -741,8 +792,11 @@
                 <h3 class="font-serif text-3xl font-semibold mt-1">Saffron &amp; Stone</h3>
                 <p class="text-xs text-muted mt-1">Small-batch sourdough, single-origin filter coffee &amp; custom celebration cakes.</p>
               </div>
-              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Business%20site%20like%20Saffron%20%26%20Stone." target="_blank" rel="noopener noreferrer"
-                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹1,499)</a>
+              <div class="flex items-center gap-2 self-start">
+                <a href="/demo-cafe.html" target="_blank" class="btn-outline px-3.5 py-2 rounded-full text-xs font-medium bg-white">Open Full Demo ↗</a>
+                <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Business%20site%20like%20Demo%2002." target="_blank" rel="noopener noreferrer"
+                   class="btn-gold px-4 py-2 rounded-full text-xs font-medium">Order (₹1,499)</a>
+              </div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
               <div class="bg-white border border-line p-4 rounded-xl flex justify-between items-center">
@@ -763,17 +817,21 @@
           </div>`
       },
       studio: {
-        url: 'https://verve-mentors.pages.dev',
+        url: 'primexweb.pages.dev/demo-studio.html',
+        href: '/demo-studio.html',
         html: `
           <div class="max-w-3xl mx-auto">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
               <div>
                 <span class="font-mono text-[10px] uppercase tracking-widest text-gold">Academy &amp; Coaching</span>
                 <h3 class="font-serif text-3xl font-semibold mt-1">Verve Design Mentorship</h3>
-                <p class="text-xs text-muted mt-1">Weekend cohorts teaching UI craft, portfolio building &amp; freelance client acquisition.</p>
+                <p class="text-xs text-muted mt-1">Weekend cohorts teaching UI craft, portfolio building &amp; freelance growth.</p>
               </div>
-              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Studio%20site%20like%20Verve%20Mentorship." target="_blank" rel="noopener noreferrer"
-                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹2,999)</a>
+              <div class="flex items-center gap-2 self-start">
+                <a href="/demo-studio.html" target="_blank" class="btn-outline px-3.5 py-2 rounded-full text-xs font-medium bg-white">Open Full Demo ↗</a>
+                <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Studio%20site%20like%20Demo%2003." target="_blank" rel="noopener noreferrer"
+                   class="btn-gold px-4 py-2 rounded-full text-xs font-medium">Order (₹2,999)</a>
+              </div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
               <div class="bg-white border border-line p-4 rounded-xl">
@@ -798,6 +856,7 @@
 
     function setDemo(type) {
       document.getElementById('demo-address').textContent = demos[type].url;
+      document.getElementById('demo-open-link').href = demos[type].href;
       document.getElementById('demo-canvas').innerHTML = demos[type].html;
       document.querySelectorAll('.demo-btn').forEach(b => {
         b.classList.remove('bg-ink', 'text-ivory', 'border-ink');
@@ -827,9 +886,11 @@
       }
     }
 
-    // Cost Estimator Logic
+    // Cost & Domain Estimator Logic
     let selectedBasePrice = 1499;
     let selectedBaseName = 'Business Landing Page';
+    let selectedDomainPrice = 0;
+    let selectedDomainName = 'Free .pages.dev Link';
 
     function setBase(price, name) {
       selectedBasePrice = price;
@@ -846,8 +907,23 @@
       updateEstimate();
     }
 
+    function setDomain(price, name) {
+      selectedDomainPrice = price;
+      selectedDomainName = name;
+      document.querySelectorAll('.est-dom').forEach(btn => {
+        if (Number(btn.dataset.dprice) === price) {
+          btn.classList.remove('border', 'border-line');
+          btn.classList.add('border-2', 'border-gold', 'bg-ivory');
+        } else {
+          btn.classList.remove('border-2', 'border-gold', 'bg-ivory');
+          btn.classList.add('border', 'border-line');
+        }
+      });
+      updateEstimate();
+    }
+
     function updateEstimate() {
-      let total = selectedBasePrice;
+      let total = selectedBasePrice + selectedDomainPrice;
       const addons = [];
       document.querySelectorAll('.est-addon:checked').forEach(cb => {
         total += Number(cb.value);
@@ -855,11 +931,11 @@
       });
       const formatted = '₹' + total.toLocaleString('en-IN');
       document.getElementById('est-total').textContent = formatted;
-      const addonText = addons.length ? ' + ' + addons.join(', ') : '';
+      const addonText = addons.length ? ' • Extras: ' + addons.join(', ') : '';
       document.getElementById('est-summary').textContent =
-        `Selected: ${selectedBaseName}${addonText} • Free Cloudflare Pages hosting & SSL included.`;
+        `Package: ${selectedBaseName} • Domain: ${selectedDomainName}${addonText}`;
 
-      const msg = `Hi PrimeXWeb! I estimated a project: ${selectedBaseName}${addonText} (Total: ${formatted}).`;
+      const msg = `Hi PrimeXWeb! Quote: ${selectedBaseName} + ${selectedDomainName}${addonText} (Total: ${formatted}).`;
       document.getElementById('est-cta').href = `https://t.me/PrimeXAtharva?text=${encodeURIComponent(msg)}`;
     }
 
