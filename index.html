@@ -3,29 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PrimeXWeb — Custom Editorial Websites for Brands & Creators</title>
-  <meta name="description" content="PrimeXWeb builds fast, bespoke, non-template websites for Indian businesses, creators, and brands. Deployed on high-speed global edge hosting. Starting at ₹499." />
+  <title>PrimeXWeb — Independent Digital Design &amp; Web Studio</title>
+  <meta name="description" content="PrimeXWeb crafts bespoke, editorial, high-speed websites for Indian brands, creators, and local businesses. Warm White &amp; Gold aesthetic. Packages starting at ₹499." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://primexweb.pages.dev/" />
 
   <!-- Open Graph / Social Share Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PrimeXWeb" />
-  <meta property="og:title" content="PrimeXWeb — Bespoke Websites Without Generic Templates" />
-  <meta property="og:description" content="Hand-crafted, ultra-fast static websites in warm editorial design. Launch packages starting at ₹499." />
+  <meta property="og:title" content="PrimeXWeb — Bespoke Web Architecture &amp; Design" />
+  <meta property="og:description" content="Editorial, non-template websites built from scratch for creators and businesses. Zero monthly hosting fees. Starting at ₹499." />
   <meta property="og:url" content="https://primexweb.pages.dev/" />
-  <meta property="og:image" content="https://primexweb.pages.dev/og-preview.svg" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Custom SVG Favicon (White & Brushed Gold) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF8F3'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23B8893A' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23181715'%3EP%3Ctspan fill='%23B8893A'%3EX%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
 
-  <!-- Editorial Typography: Cormorant Garamond + Plus Jakarta Sans + JetBrains Mono -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS Play CDN -->
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -33,12 +32,12 @@
         extend: {
           colors: {
             ivory: '#FAF8F3',
-            alabaster: '#F3EFE6',
+            alabaster: '#F2EDE2',
             ink: '#181715',
-            muted: '#5E5A52',
+            muted: '#5C584F',
             gold: '#B8893A',
-            goldDark: '#9A6F26',
-            line: '#E4DDD0'
+            goldDark: '#946921',
+            line: '#E2DACB'
           },
           fontFamily: {
             serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
@@ -50,7 +49,7 @@
     };
   </script>
 
-  <!-- AOS (Animate On Scroll) -->
+  <!-- AOS -->
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
   <style>
@@ -63,7 +62,6 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    /* Subtle paper-grain texture for tactile non-AI finish */
     .paper-grain::before {
       content: "";
       position: fixed;
@@ -75,7 +73,7 @@
       background-size: 18px 18px;
     }
     .gold-rule {
-      background: linear-gradient(90deg, rgba(184,137,58,0.15), rgba(184,137,58,0.65), rgba(184,137,58,0.15));
+      background: linear-gradient(90deg, rgba(184,137,58,0.1), rgba(184,137,58,0.6), rgba(184,137,58,0.1));
       height: 1px;
     }
     .btn-gold {
@@ -93,448 +91,779 @@
     .btn-outline {
       background-color: transparent;
       color: #181715;
-      border: 1px solid #D6CCB9;
+      border: 1px solid #D5CBB8;
       transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .btn-outline:hover {
       border-color: #B8893A;
-      color: #9A6F26;
-      background-color: #F3EFE6;
+      color: #946921;
+      background-color: #F2EDE2;
     }
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 28s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
     @media (prefers-reduced-motion: reduce) {
       [data-aos] { opacity: 1 !important; transform: none !important; }
+      .animate-marquee { animation: none; }
     }
   </style>
 </head>
 <body class="paper-grain selection:bg-gold/20 selection:text-ink">
 
-  <!-- Top Navigation -->
-  <header class="sticky top-0 z-40 bg-ivory/90 backdrop-blur-md border-b border-line">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2.5 group" aria-label="PrimeXWeb Home">
-        <span class="w-8 h-8 rounded-lg border border-gold/60 bg-white flex items-center justify-center font-serif font-bold text-lg tracking-tight">
+  <!-- Sticky Architectural Header -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-line">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3" aria-label="PrimeXWeb Home">
+        <span class="w-9 h-9 rounded-lg border border-gold bg-white flex items-center justify-center font-serif font-bold text-xl tracking-tight shadow-2xs">
           P<span class="text-gold">X</span>
         </span>
-        <span class="font-serif text-2xl font-semibold tracking-tight text-ink">
-          Prime<span class="text-gold">X</span>Web
-        </span>
+        <div>
+          <span class="font-serif text-2xl font-semibold tracking-tight text-ink block leading-none">
+            Prime<span class="text-gold">X</span>Web
+          </span>
+          <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-muted block mt-0.5">
+            Design Studio
+          </span>
+        </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm text-muted">
-        <a href="#concepts" class="hover:text-ink transition-colors">Concept Demos</a>
-        <a href="#pricing" class="hover:text-ink transition-colors">Starter Pricing</a>
-        <a href="#process" class="hover:text-ink transition-colors">How It Works</a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm text-muted">
+        <a href="#showcase" class="hover:text-ink transition-colors">Live Showcase</a>
+        <a href="#difference" class="hover:text-ink transition-colors">Why PrimeXWeb</a>
+        <a href="#packages" class="hover:text-ink transition-colors">Packages (₹)</a>
+        <a href="#estimator" class="hover:text-ink transition-colors">Cost Estimator</a>
+        <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
       </nav>
 
-      <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
-         class="btn-gold px-4 py-2 rounded-full text-xs sm:text-sm font-medium inline-flex items-center gap-2 min-h-[40px]">
-        <span>Start on Telegram</span>
-        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-      </a>
+      <div class="flex items-center gap-2.5">
+        <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram"
+           class="btn-outline w-10 h-10 rounded-full inline-flex items-center justify-center">
+          <i data-lucide="instagram" class="w-4 h-4 text-gold"></i>
+        </a>
+        <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
+           class="btn-gold px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium inline-flex items-center gap-2 min-h-[42px]">
+          <span>Start Project</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
-    <section class="pt-16 pb-20 sm:pt-24 sm:pb-28 px-5 sm:px-8 max-w-6xl mx-auto">
-      <div class="max-w-3xl" data-aos="fade-up" data-aos-duration="700">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gold/40 bg-white/80 mb-8">
-          <span class="w-2 h-2 rounded-full bg-gold"></span>
-          <span class="font-mono text-[11px] uppercase tracking-widest text-muted">
-            PrimeXWeb // Starter Launch Edition
-          </span>
+    <!-- 01. Full-Scale Editorial Hero -->
+    <section class="pt-14 pb-20 sm:pt-24 sm:pb-28 px-5 sm:px-8 max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+        <div class="lg:col-span-8" data-aos="fade-up" data-aos-duration="700">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-gold/50 bg-white mb-8">
+            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+            <span class="font-mono text-[11px] uppercase tracking-widest text-ink">
+              PrimeXWeb // Starter Launch Edition — Taking New Projects
+            </span>
+          </div>
+
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-[5.25rem] font-semibold leading-[1.02] tracking-[-0.03em] text-ink mb-7">
+            Bespoke websites built with <span class="italic font-medium text-gold">editorial craft</span>, not generic templates.
+          </h1>
+
+          <p class="text-base sm:text-xl text-muted leading-relaxed max-w-2xl mb-10">
+            We design, engineer, and deploy ultra-fast static websites for Indian brands, creators, coaches, and local businesses. Warm bespoke aesthetics, zero monthly hosting fees, and direct builder access.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
+               class="btn-gold px-8 py-4 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[52px]">
+              <i data-lucide="send" class="w-4 h-4 text-gold"></i>
+              <span>Message @PrimeXAtharva on Telegram</span>
+            </a>
+            <a href="#showcase"
+               class="btn-outline px-8 py-4 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[52px] bg-white">
+              <span>Explore Interactive Demos</span>
+              <i data-lucide="arrow-down" class="w-4 h-4 text-gold"></i>
+            </a>
+          </div>
         </div>
 
-        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-semibold leading-[1.06] tracking-[-0.03em] text-ink mb-6">
-          Websites crafted with <span class="italic font-medium text-gold">editorial restraint</span>—never generic templates.
-        </h1>
-
-        <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl mb-10">
-          We design and deploy fast, custom static websites for Indian businesses, creators, and independent brands. Built clean from scratch, hosted on high-speed global edge servers, and delivered directly via Telegram or Instagram.
-        </p>
-
-        <!-- Primary & Secondary CTAs -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
-          <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
-             class="btn-gold px-7 py-3.5 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[48px]">
-            <i data-lucide="send" class="w-4 h-4 text-gold"></i>
-            <span>Message @PrimeXAtharva on Telegram</span>
-          </a>
-          <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
-             class="btn-outline px-7 py-3.5 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2.5 min-h-[48px]">
-            <i data-lucide="instagram" class="w-4 h-4 text-gold"></i>
-            <span>DM @lov.athu_18</span>
-          </a>
-        </div>
-
-        <!-- Honest Studio Pillars -->
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 mt-14 pt-8 border-t border-line">
-          <div>
-            <p class="font-mono text-xs uppercase tracking-wider text-gold mb-1">Turnaround</p>
-            <p class="font-serif text-2xl font-semibold">24 – 48 Hours</p>
-          </div>
-          <div>
-            <p class="font-mono text-xs uppercase tracking-wider text-gold mb-1">Starter Pricing</p>
-            <p class="font-serif text-2xl font-semibold">From ₹499</p>
-          </div>
-          <div class="col-span-2 sm:col-span-1">
-            <p class="font-mono text-xs uppercase tracking-wider text-gold mb-1">Hosting & SSL</p>
-            <p class="font-serif text-2xl font-semibold">Zero Monthly Fee</p>
+        <!-- Editorial Studio Spec Card -->
+        <div class="lg:col-span-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="bg-white border border-line rounded-2xl p-7 shadow-2xs">
+            <div class="flex items-center justify-between border-b border-line pb-4 mb-5">
+              <span class="font-mono text-xs uppercase tracking-widest text-gold">Studio Index</span>
+              <span class="font-mono text-xs text-muted">EST. 2026</span>
+            </div>
+            <dl class="space-y-4 text-sm">
+              <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
+                <dt class="text-muted">Starter Packages</dt>
+                <dd class="font-serif text-xl font-semibold">₹499 – ₹2,999+</dd>
+              </div>
+              <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
+                <dt class="text-muted">First Preview</dt>
+                <dd class="font-serif text-xl font-semibold">24 – 48 Hours</dd>
+              </div>
+              <div class="flex justify-between items-baseline border-b border-line/60 pb-3">
+                <dt class="text-muted">Edge Hosting &amp; SSL</dt>
+                <dd class="font-serif text-xl font-semibold">Free Forever</dd>
+              </div>
+              <div class="flex justify-between items-baseline">
+                <dt class="text-muted">Direct Desk</dt>
+                <dd class="font-mono text-xs text-goldDark">@PrimeXAtharva</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="gold-rule max-w-6xl mx-auto"></div>
+    <!-- Infinite Editorial Marquee Ribbon -->
+    <div class="border-y border-line bg-white py-3.5 overflow-hidden">
+      <div class="animate-marquee flex items-center gap-10 font-mono text-xs uppercase tracking-[0.2em] text-muted">
+        <span>Editorial Typography</span>
+        <span class="text-gold">✦</span>
+        <span>Zero Monthly Server Fees</span>
+        <span class="text-gold">✦</span>
+        <span>Sub-Second Load Speed</span>
+        <span class="text-gold">✦</span>
+        <span>Mobile-First Architecture</span>
+        <span class="text-gold">✦</span>
+        <span>SEO &amp; Social Preview Ready</span>
+        <span class="text-gold">✦</span>
+        <span>Custom Domain Support</span>
+        <span class="text-gold">✦</span>
+        <!-- Duplicate for seamless loop -->
+        <span>Editorial Typography</span>
+        <span class="text-gold">✦</span>
+        <span>Zero Monthly Server Fees</span>
+        <span class="text-gold">✦</span>
+        <span>Sub-Second Load Speed</span>
+        <span class="text-gold">✦</span>
+        <span>Mobile-First Architecture</span>
+        <span class="text-gold">✦</span>
+        <span>SEO &amp; Social Preview Ready</span>
+        <span class="text-gold">✦</span>
+        <span>Custom Domain Support</span>
+        <span class="text-gold">✦</span>
+      </div>
+    </div>
 
-    <!-- Interactive Studio Concepts (Honest Starter Showcase) -->
-    <section id="concepts" class="py-20 sm:py-28 px-5 sm:px-8 max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12" data-aos="fade-up">
+    <!-- 02. Interactive Live Mini-Website Showcase -->
+    <section id="showcase" class="py-20 sm:py-28 px-5 sm:px-8 max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12" data-aos="fade-up">
         <div>
-          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 01 / STUDIO CONCEPTS ]</p>
-          <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em]">
-            Interactive layout directions.
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 01 // INTERACTIVE SHOWCASE ]</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">
+            Inspect live layout concepts.
           </h2>
         </div>
-        <p class="text-sm text-muted max-w-md">
-          Preview three clean design directions we build for starter clients. Tap any concept below to inspect its live layout structure.
+        <p class="text-sm sm:text-base text-muted max-w-md">
+          Switch between three real website directions and toggle Desktop or Mobile view to see how your brand looks before you even order.
         </p>
       </div>
 
-      <!-- Concept Switcher Tabs -->
-      <div class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Website Design Concepts" data-aos="fade-up">
-        <button onclick="selectConcept('creator')" id="tab-creator" role="tab" aria-selected="true"
-                class="concept-tab px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider border border-gold bg-ink text-ivory transition-all min-h-[44px]">
-          01. Creator &amp; Bio Hub
-        </button>
-        <button onclick="selectConcept('local')" id="tab-local" role="tab" aria-selected="false"
-                class="concept-tab px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider border border-line bg-white text-muted hover:border-gold transition-all min-h-[44px]">
-          02. Local Brand / Café
-        </button>
-        <button onclick="selectConcept('agency')" id="tab-agency" role="tab" aria-selected="false"
-                class="concept-tab px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider border border-line bg-white text-muted hover:border-gold transition-all min-h-[44px]">
-          03. Service / Coaching Studio
-        </button>
-      </div>
-
-      <!-- Live Interactive Preview Frame -->
-      <div class="bg-white border border-line rounded-2xl overflow-hidden shadow-sm" data-aos="fade-up">
-        <!-- Browser Top Bar -->
-        <div class="px-4 py-3 bg-alabaster border-b border-line flex items-center justify-between">
-          <div class="flex items-center gap-1.5">
-            <span class="w-2.5 h-2.5 rounded-full bg-gold/60"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
-          </div>
-          <span id="preview-url" class="font-mono text-xs text-muted bg-white px-3 py-1 rounded border border-line">
-            creator-hub.pages.dev
-          </span>
-          <span class="font-mono text-[11px] text-gold uppercase">Concept Preview</span>
+      <!-- Controls Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6" data-aos="fade-up">
+        <div class="flex flex-wrap gap-2" role="tablist">
+          <button onclick="setDemo('creator')" id="btn-creator" class="demo-btn px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider bg-ink text-ivory border border-ink min-h-[42px]">
+            01. Creator &amp; Bio Site
+          </button>
+          <button onclick="setDemo('cafe')" id="btn-cafe" class="demo-btn px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider bg-white text-muted border border-line hover:border-gold min-h-[42px]">
+            02. Boutique &amp; Café
+          </button>
+          <button onclick="setDemo('studio')" id="btn-studio" class="demo-btn px-4 py-2.5 rounded-full text-xs font-mono uppercase tracking-wider bg-white text-muted border border-line hover:border-gold min-h-[42px]">
+            03. Coaching &amp; Agency
+          </button>
         </div>
 
-        <!-- Preview Content Area -->
-        <div id="preview-body" class="p-6 sm:p-12 transition-opacity duration-300">
-          <!-- Populated cleanly via JS -->
+        <!-- Viewport Toggle -->
+        <div class="inline-flex items-center bg-white border border-line rounded-full p-1 self-start">
+          <button onclick="setViewport('desktop')" id="vp-desktop" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-alabaster text-ink inline-flex items-center gap-1.5">
+            <i data-lucide="monitor" class="w-3.5 h-3.5 text-gold"></i> Desktop
+          </button>
+          <button onclick="setViewport('mobile')" id="vp-mobile" class="px-3.5 py-1.5 rounded-full text-xs font-mono text-muted inline-flex items-center gap-1.5">
+            <i data-lucide="smartphone" class="w-3.5 h-3.5 text-gold"></i> Mobile
+          </button>
+        </div>
+      </div>
+
+      <!-- Browser Frame -->
+      <div class="bg-alabaster/70 border border-line rounded-3xl p-4 sm:p-8 flex justify-center" data-aos="fade-up">
+        <div id="demo-frame" class="w-full transition-all duration-500 bg-white border border-line rounded-2xl overflow-hidden shadow-sm">
+          <!-- Browser Chrome -->
+          <div class="px-4 py-3 bg-ivory border-b border-line flex items-center justify-between">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-gold"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-line"></span>
+            </div>
+            <span id="demo-address" class="font-mono text-xs text-muted bg-white px-3 py-1 rounded border border-line">
+              https://aarav-creates.pages.dev
+            </span>
+            <span class="font-mono text-[10px] uppercase tracking-wider text-gold hidden sm:inline">Live Preview</span>
+          </div>
+
+          <!-- Rendered Mini-Website Inside Frame -->
+          <div id="demo-canvas" class="p-6 sm:p-10 bg-[#FAF8F3]">
+            <!-- Populated via JS -->
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="gold-rule max-w-6xl mx-auto"></div>
+    <div class="gold-rule max-w-7xl mx-auto"></div>
 
-    <!-- Starter Launch Pricing in INR -->
-    <section id="pricing" class="py-20 sm:py-28 px-5 sm:px-8 max-w-6xl mx-auto">
+    <!-- 03. Why PrimeXWeb vs Generic Builders -->
+    <section id="difference" class="py-20 sm:py-28 px-5 sm:px-8 max-w-7xl mx-auto">
       <div class="max-w-2xl mb-14" data-aos="fade-up">
-        <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 02 / LAUNCH PACKAGES ]</p>
-        <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em] mb-4">
-          Honest starter pricing in Rupees.
+        <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 02 // THE STUDIO DIFFERENCE ]</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold tracking-[-0.02em] mb-4">
+          Why custom static architecture beats bloated builders.
         </h2>
         <p class="text-sm sm:text-base text-muted">
-          Special introductory rates while we build our public showcase. Every site includes mobile optimization, SSL security, and free edge hosting setup.
+          Most cheap websites look identical, load slowly on mobile data, and lock you into recurring monthly fees. We build differently.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Tier 1 -->
-        <article class="bg-white border border-line rounded-2xl p-7 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="0">
+      <div class="bg-white border border-line rounded-2xl overflow-hidden" data-aos="fade-up">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-line bg-alabaster/60 font-mono text-xs uppercase tracking-wider">
+                <th class="py-4 px-6 text-muted">Feature</th>
+                <th class="py-4 px-6 text-ink bg-gold/10 border-x border-gold/20">PrimeXWeb Studio</th>
+                <th class="py-4 px-6 text-muted">Generic AI / Drag-Drop Templates</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line text-sm">
+              <tr>
+                <td class="py-4 px-6 font-medium">Visual Identity</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">Custom Warm Editorial &amp; Bespoke Typography</td>
+                <td class="py-4 px-6 text-muted">Overused neon gradients &amp; cookie-cutter blocks</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-6 font-medium">Monthly Hosting Cost</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">₹0 / month (Cloudflare Global Edge)</td>
+                <td class="py-4 px-6 text-muted">₹500 – ₹1,500 every single month</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-6 font-medium">Mobile Page Speed</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">Instant (&lt; 0.5s clean HTML/CSS/JS)</td>
+                <td class="py-4 px-6 text-muted">Heavy scripts that lag on 4G connections</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-6 font-medium">Code Ownership</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">100% yours (Full GitHub &amp; source files)</td>
+                <td class="py-4 px-6 text-muted">Locked inside platform subscriptions</td>
+              </tr>
+              <tr>
+                <td class="py-4 px-6 font-medium">Launch Hygiene</td>
+                <td class="py-4 px-6 bg-gold/5 border-x border-gold/20 font-medium text-ink">SSL, SEO Meta, Favicon, 404, Privacy &amp; Terms included</td>
+                <td class="py-4 px-6 text-muted">Basic setup; extras cost extra</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-rule max-w-7xl mx-auto"></div>
+
+    <!-- 04. Starter Packages in INR -->
+    <section id="packages" class="py-20 sm:py-28 px-5 sm:px-8 max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14" data-aos="fade-up">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 03 // STARTER PRICING ]</p>
+          <h2 class="font-serif text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">
+            Transparent launch rates in ₹.
+          </h2>
+        </div>
+        <span class="font-mono text-xs px-3.5 py-2 rounded-full bg-gold/15 text-goldDark self-start md:self-auto">
+          One-Time Payment • No Hidden Subscriptions
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        <!-- Package 1 -->
+        <article class="bg-white border border-line rounded-2xl p-8 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="0">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="font-mono text-xs uppercase tracking-wider text-muted">Tier 01</span>
-              <span class="font-mono text-[11px] px-2.5 py-0.5 rounded bg-alabaster text-muted">24h Delivery</span>
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-mono text-xs uppercase tracking-wider text-muted">Package 01</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-alabaster text-ink">24h Delivery</span>
             </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Creator / Link Hub</h3>
-            <p class="text-sm text-muted mb-6">Clean single-screen identity page for Instagram &amp; Telegram creators.</p>
-            <div class="mb-6 pb-6 border-b border-line">
-              <span class="font-serif text-4xl font-bold text-ink">₹499</span>
-              <span class="text-xs text-muted ml-1">one-time</span>
+            <h3 class="font-serif text-3xl font-semibold mb-2">Creator &amp; Link Hub</h3>
+            <p class="text-sm text-muted mb-6">A refined single-page identity hub for Instagram creators, gamers, and Telegram admins.</p>
+            <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
+              <span class="font-serif text-5xl font-bold text-ink">₹499</span>
+              <span class="text-xs text-muted">one-time</span>
             </div>
-            <ul class="space-y-3 text-sm text-ink/90 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Custom profile, bio &amp; direct social/payment buttons</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Mobile-first responsive layout</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Free live link (<code class="font-mono text-xs">.pages.dev</code>)</span>
-              </li>
+            <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom profile layout + social, channel &amp; UPI/booking links</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom SVG favicon &amp; mobile-first responsive styling</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Free HTTPS hosting on <code class="font-mono text-xs">.pages.dev</code></span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>1 round of text/link edits</span></li>
             </ul>
           </div>
-          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20the%20%E2%82%B9499%20Creator%20Link%20Hub%20website."
+          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20to%20book%20Package%2001%20(Creator%20%26%20Link%20Hub%20-%20%E2%82%B9499)."
              target="_blank" rel="noopener noreferrer"
-             class="btn-outline w-full py-3 rounded-xl text-sm font-medium text-center">
-            Book Creator Hub
+             class="btn-outline w-full py-3.5 rounded-xl text-sm font-medium text-center">
+            Select Creator Hub
           </a>
         </article>
 
-        <!-- Tier 2 (Featured) -->
-        <article class="bg-white border-2 border-gold rounded-2xl p-7 flex flex-col justify-between relative shadow-sm" data-aos="fade-up" data-aos-delay="100">
+        <!-- Package 2 (Most Popular) -->
+        <article class="bg-white border-2 border-gold rounded-2xl p-8 flex flex-col justify-between shadow-sm relative" data-aos="fade-up" data-aos-delay="100">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="font-mono text-xs uppercase tracking-wider text-gold font-medium">Tier 02 // Recommended</span>
-              <span class="font-mono text-[11px] px-2.5 py-0.5 rounded bg-gold/15 text-goldDark">48h Delivery</span>
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-mono text-xs uppercase tracking-wider text-gold font-medium">Package 02 // Most Popular</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-gold/15 text-goldDark">48h Delivery</span>
             </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Business Landing Page</h3>
-            <p class="text-sm text-muted mb-6">Complete editorial one-page website for shops, freelancers &amp; brands.</p>
-            <div class="mb-6 pb-6 border-b border-line">
-              <span class="font-serif text-4xl font-bold text-ink">₹1,499</span>
-              <span class="text-xs text-muted ml-1">one-time</span>
+            <h3 class="font-serif text-3xl font-semibold mb-2">Business Landing Page</h3>
+            <p class="text-sm text-muted mb-6">Complete editorial showcase for local businesses, cafés, clinics, and freelancers.</p>
+            <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
+              <span class="font-serif text-5xl font-bold text-ink">₹1,499</span>
+              <span class="text-xs text-muted">one-time</span>
             </div>
-            <ul class="space-y-3 text-sm text-ink/90 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Hero, Services/Menu, Gallery &amp; Direct Inquiry CTAs</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Smooth scroll choreography &amp; custom typography</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Google SEO tags, favicon &amp; WhatsApp/IG share preview</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>2 rounds of design refinements included</span>
-              </li>
+            <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Full multi-section page (Hero, Services/Menu, Gallery, FAQ, CTA)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Smooth scroll choreography &amp; bespoke color/font pairing</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Direct WhatsApp, Telegram, Instagram &amp; Google Maps buttons</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>SEO meta tags, social share card &amp; 2 revision rounds</span></li>
             </ul>
           </div>
-          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20the%20%E2%82%B91,499%20Business%20Landing%20Page."
+          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20to%20book%20Package%2002%20(Business%20Landing%20Page%20-%20%E2%82%B91,499)."
              target="_blank" rel="noopener noreferrer"
-             class="btn-gold w-full py-3 rounded-xl text-sm font-medium text-center">
-            Start Business Site
+             class="btn-gold w-full py-3.5 rounded-xl text-sm font-medium text-center">
+            Start Business Website
           </a>
         </article>
 
-        <!-- Tier 3 -->
-        <article class="bg-white border border-line rounded-2xl p-7 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
+        <!-- Package 3 -->
+        <article class="bg-white border border-line rounded-2xl p-8 flex flex-col justify-between" data-aos="fade-up" data-aos-delay="200">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="font-mono text-xs uppercase tracking-wider text-muted">Tier 03</span>
-              <span class="font-mono text-[11px] px-2.5 py-0.5 rounded bg-alabaster text-muted">3–4 Days</span>
+            <div class="flex items-center justify-between mb-5">
+              <span class="font-mono text-xs uppercase tracking-wider text-muted">Package 03</span>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded bg-alabaster text-ink">3–4 Days</span>
             </div>
-            <h3 class="font-serif text-2xl font-semibold mb-2">Multi-Page Studio Site</h3>
-            <p class="text-sm text-muted mb-6">Structured multi-page presence with full launch compliance.</p>
-            <div class="mb-6 pb-6 border-b border-line">
-              <span class="font-serif text-4xl font-bold text-ink">₹2,999</span>
-              <span class="text-xs text-muted ml-1">starting</span>
+            <h3 class="font-serif text-3xl font-semibold mb-2">Full Multi-Page Site</h3>
+            <p class="text-sm text-muted mb-6">Complete brand architecture with dedicated pages and launch compliance.</p>
+            <div class="mb-6 pb-6 border-b border-line flex items-baseline gap-2">
+              <span class="font-serif text-5xl font-bold text-ink">₹2,999</span>
+              <span class="text-xs text-muted">starting</span>
             </div>
-            <ul class="space-y-3 text-sm text-ink/90 mb-8">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Up to 4 custom pages (Home, Work, About, Contact)</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Privacy Policy, Terms, Custom 404 &amp; Sitemap included</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i>
-                <span>Custom <code class="font-mono text-xs">.in</code> / <code class="font-mono text-xs">.com</code> domain connection support</span>
-              </li>
+            <ul class="space-y-3.5 text-sm text-ink/90 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Up to 4 custom pages (Home, Services/Work, About, Contact)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Privacy Policy, Terms, Custom 404, Sitemap &amp; Robots.txt</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Custom <code class="font-mono text-xs">.in</code> / <code class="font-mono text-xs">.com</code> domain DNS setup assistance</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold shrink-0 mt-0.5"></i><span>Full GitHub repository &amp; source code handover</span></li>
             </ul>
           </div>
-          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20to%20discuss%20a%20%E2%82%B92,999%20Multi-Page%20Website."
+          <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20to%20discuss%20Package%2003%20(Full%20Multi-Page%20Site%20-%20%E2%82%B92,999)."
              target="_blank" rel="noopener noreferrer"
-             class="btn-outline w-full py-3 rounded-xl text-sm font-medium text-center">
-            Discuss Custom Scope
+             class="btn-outline w-full py-3.5 rounded-xl text-sm font-medium text-center">
+            Book Multi-Page Build
           </a>
         </article>
       </div>
     </section>
 
-    <div class="gold-rule max-w-6xl mx-auto"></div>
+    <div class="gold-rule max-w-7xl mx-auto"></div>
 
-    <!-- Simple 3-Step Workflow -->
-    <section id="process" class="py-20 sm:py-28 px-5 sm:px-8 max-w-6xl mx-auto">
-      <div class="mb-14" data-aos="fade-up">
-        <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 03 / HOW IT WORKS ]</p>
-        <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em]">
-          From message to live URL in three steps.
+    <!-- 05. Interactive Project Cost Estimator -->
+    <section id="estimator" class="py-20 sm:py-28 px-5 sm:px-8 max-w-7xl mx-auto">
+      <div class="bg-white border border-line rounded-3xl p-7 sm:p-12" data-aos="fade-up">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7">
+            <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 04 // INSTANT QUOTE BUILDER ]</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em] mb-3">
+              Estimate your website in seconds.
+            </h2>
+            <p class="text-sm text-muted mb-8">
+              Choose your base package and optional extras to generate a ready-to-send inquiry directly to Telegram.
+            </p>
+
+            <!-- Base Plan Selector -->
+            <div class="mb-6">
+              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">1. Select Base Package</label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <button type="button" onclick="setBase(499, 'Creator & Link Hub')" class="est-base p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-price="499">
+                  <span class="font-serif text-lg font-semibold block">Creator Hub</span>
+                  <span class="font-mono text-xs text-goldDark">₹499</span>
+                </button>
+                <button type="button" onclick="setBase(1499, 'Business Landing Page')" class="est-base p-3.5 rounded-xl border-2 border-gold bg-ivory text-left transition-all" data-price="1499">
+                  <span class="font-serif text-lg font-semibold block">Business Page</span>
+                  <span class="font-mono text-xs text-goldDark">₹1,499</span>
+                </button>
+                <button type="button" onclick="setBase(2999, 'Full Multi-Page Site')" class="est-base p-3.5 rounded-xl border border-line text-left hover:border-gold transition-all" data-price="2999">
+                  <span class="font-serif text-lg font-semibold block">Multi-Page Site</span>
+                  <span class="font-mono text-xs text-goldDark">₹2,999</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Optional Add-ons -->
+            <div>
+              <label class="font-mono text-xs uppercase tracking-wider text-ink block mb-3">2. Optional Add-Ons</label>
+              <div class="space-y-2.5 text-sm">
+                <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
+                  <span class="flex items-center gap-3">
+                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="299" data-name="Custom Domain DNS Setup" onchange="updateEstimate()" />
+                    <span>Custom Domain (<code class="font-mono text-xs">.in/.com</code>) Connection Setup</span>
+                  </span>
+                  <span class="font-mono text-xs text-muted">+₹299</span>
+                </label>
+                <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
+                  <span class="flex items-center gap-3">
+                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="299" data-name="Google Business Profile Optimization" onchange="updateEstimate()" />
+                    <span>Google Business Profile &amp; Local SEO Setup</span>
+                  </span>
+                  <span class="font-mono text-xs text-muted">+₹299</span>
+                </label>
+                <label class="flex items-center justify-between p-3.5 rounded-xl border border-line bg-ivory/60 cursor-pointer hover:border-gold">
+                  <span class="flex items-center gap-3">
+                    <input type="checkbox" class="est-addon accent-[#B8893A] w-4 h-4" value="399" data-name="Priority 24-Hour Express Delivery" onchange="updateEstimate()" />
+                    <span>Priority 24-Hour Express Delivery</span>
+                  </span>
+                  <span class="font-mono text-xs text-muted">+₹399</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary Box -->
+          <div class="lg:col-span-5 bg-alabaster border border-gold/40 rounded-2xl p-7">
+            <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">Estimated Total</p>
+            <div class="flex items-baseline gap-2 mb-4">
+              <span id="est-total" class="font-serif text-5xl sm:text-6xl font-bold text-ink">₹1,499</span>
+              <span class="text-xs text-muted">one-time</span>
+            </div>
+            <p id="est-summary" class="text-xs text-muted leading-relaxed mb-6 pb-6 border-b border-line">
+              Selected: Business Landing Page • Free Cloudflare Pages hosting &amp; SSL included.
+            </p>
+            <a id="est-cta" href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20estimated%20a%20project%3A%20Business%20Landing%20Page%20(Total%3A%20%E2%82%B91,499)."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-gold w-full py-4 rounded-xl text-sm font-medium inline-flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4 text-gold"></i>
+              <span>Send This Quote on Telegram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-rule max-w-7xl mx-auto"></div>
+
+    <!-- 06. FAQ Accordion -->
+    <section id="faq" class="py-20 sm:py-28 px-5 sm:px-8 max-w-4xl mx-auto">
+      <div class="text-center mb-14" data-aos="fade-up">
+        <p class="font-mono text-xs uppercase tracking-widest text-gold mb-2">[ 05 // QUESTIONS &amp; ANSWERS ]</p>
+        <h2 class="font-serif text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">
+          Everything you need to know.
         </h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="border-t-2 border-gold pt-6" data-aos="fade-up" data-aos-delay="0">
-          <span class="font-mono text-xs text-gold">STEP 01</span>
-          <h3 class="font-serif text-2xl font-semibold mt-2 mb-2">Send Your Brief</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            Message your business name, what you offer, and your contact links on Telegram or Instagram. No long forms required.
+      <div class="space-y-3.5" data-aos="fade-up">
+        <details class="group bg-white border border-line rounded-2xl p-6 open:border-gold" open>
+          <summary class="flex items-center justify-between cursor-pointer font-serif text-xl sm:text-2xl font-semibold">
+            <span>Do I have to pay monthly hosting charges?</span>
+            <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
+            No. We deploy your website on Cloudflare Pages (<code class="font-mono text-xs">yourname.pages.dev</code>), which provides free global hosting, unlimited static bandwidth, and automatic HTTPS security with zero monthly fees.
           </p>
-        </div>
+        </details>
 
-        <div class="border-t-2 border-line pt-6" data-aos="fade-up" data-aos-delay="100">
-          <span class="font-mono text-xs text-gold">STEP 02</span>
-          <h3 class="font-serif text-2xl font-semibold mt-2 mb-2">Preview Live Link</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            Within 24–48 hours, you receive a private live preview link to test on your own phone and request text or color tweaks.
+        <details class="group bg-white border border-line rounded-2xl p-6 open:border-gold">
+          <summary class="flex items-center justify-between cursor-pointer font-serif text-xl sm:text-2xl font-semibold">
+            <span>Can I connect my own .in or .com domain later?</span>
+            <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
+            Yes. You can launch free on <code class="font-mono text-xs">.pages.dev</code> today and connect any custom <code class="font-mono text-xs">.in</code> or <code class="font-mono text-xs">.com</code> domain whenever you are ready—without rebuilding your site.
           </p>
-        </div>
+        </details>
 
-        <div class="border-t-2 border-line pt-6" data-aos="fade-up" data-aos-delay="200">
-          <span class="font-mono text-xs text-gold">STEP 03</span>
-          <h3 class="font-serif text-2xl font-semibold mt-2 mb-2">Launch &amp; Share</h3>
-          <p class="text-sm text-muted leading-relaxed">
-            Your finished website goes live with free HTTPS hosting, clean SEO tags, and full source files handed over to you.
+        <details class="group bg-white border border-line rounded-2xl p-6 open:border-gold">
+          <summary class="flex items-center justify-between cursor-pointer font-serif text-xl sm:text-2xl font-semibold">
+            <span>What do I need to send to get started?</span>
+            <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
+            Just DM your business or brand name, a short description of what you offer, your prices/services (if any), and your contact links (WhatsApp, Instagram, Telegram, or location) to <strong>@PrimeXAtharva</strong>.
           </p>
-        </div>
+        </details>
+
+        <details class="group bg-white border border-line rounded-2xl p-6 open:border-gold">
+          <summary class="flex items-center justify-between cursor-pointer font-serif text-xl sm:text-2xl font-semibold">
+            <span>Will I get the actual code files?</span>
+            <i data-lucide="plus" class="w-5 h-5 text-gold transition-transform group-open:rotate-45 shrink-0"></i>
+          </summary>
+          <p class="text-sm text-muted leading-relaxed mt-3 pt-3 border-t border-line">
+            Yes. Every package includes full ownership of your clean HTML, CSS, and JavaScript files so you are never locked in.
+          </p>
+        </details>
       </div>
+    </section>
 
-      <!-- Final Single Call to Action -->
-      <div class="mt-20 bg-alabaster border border-gold/40 rounded-3xl p-8 sm:p-14 text-center" data-aos="fade-up">
-        <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">Ready When You Are</p>
-        <h2 class="font-serif text-3xl sm:text-5xl font-semibold tracking-[-0.02em] max-w-2xl mx-auto mb-5">
-          Let’s build a website your customers actually trust.
-        </h2>
-        <p class="text-sm sm:text-base text-muted max-w-xl mx-auto mb-8">
-          Direct communication with the builder—no middlemen, no bloated monthly retainers.
-        </p>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
-          <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
-             class="btn-gold px-8 py-4 rounded-full text-sm font-medium inline-flex items-center gap-2.5 min-h-[48px]">
-            <i data-lucide="send" class="w-4 h-4 text-gold"></i>
-            <span>Chat on Telegram (@PrimeXAtharva)</span>
-          </a>
-          <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
-             class="btn-outline px-8 py-4 rounded-full text-sm font-medium inline-flex items-center gap-2.5 min-h-[48px] bg-white">
-            <i data-lucide="instagram" class="w-4 h-4 text-gold"></i>
-            <span>Instagram (@lov.athu_18)</span>
-          </a>
+    <!-- 07. Final Full-Width Closing Banner -->
+    <section class="pb-24 px-5 sm:px-8 max-w-7xl mx-auto" data-aos="fade-up">
+      <div class="bg-ink text-ivory rounded-3xl p-8 sm:p-16 relative overflow-hidden">
+        <div class="max-w-2xl relative z-10">
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">[ START YOUR BUILD ]</p>
+          <h2 class="font-serif text-4xl sm:text-6xl font-semibold leading-tight mb-5">
+            Ready to launch a website that looks truly <span class="italic text-gold">custom-crafted</span>?
+          </h2>
+          <p class="text-sm sm:text-base text-ivory/75 mb-8 leading-relaxed">
+            Message directly on Telegram or Instagram—get a live preview link within 24–48 hours.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-3.5">
+            <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer"
+               class="bg-gold text-ink hover:bg-white transition-colors px-7 py-4 rounded-full text-sm font-semibold inline-flex items-center justify-center gap-2 min-h-[50px]">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Telegram: @PrimeXAtharva</span>
+            </a>
+            <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer"
+               class="border border-ivory/25 text-ivory hover:border-gold hover:text-gold transition-colors px-7 py-4 rounded-full text-sm font-medium inline-flex items-center justify-center gap-2 min-h-[50px]">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+              <span>Instagram: @lov.athu_18</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer with Legal Links -->
-  <footer class="border-t border-line bg-white py-10 px-5 sm:px-8">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
-      <div class="flex items-center gap-2">
-        <span class="font-serif text-base font-semibold text-ink">Prime<span class="text-gold">X</span>Web</span>
-        <span>•</span>
-        <span>© 2026 All rights reserved.</span>
+  <!-- Full Editorial Footer -->
+  <footer class="border-t border-line bg-white pt-14 pb-10 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-line">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-2.5 mb-3">
+            <span class="w-8 h-8 rounded-lg border border-gold bg-ivory flex items-center justify-center font-serif font-bold text-lg">
+              P<span class="text-gold">X</span>
+            </span>
+            <span class="font-serif text-2xl font-semibold">Prime<span class="text-gold">X</span>Web</span>
+          </div>
+          <p class="text-sm text-muted max-w-sm leading-relaxed">
+            Independent web design studio crafting warm, fast, non-template websites for Indian businesses and creators.
+          </p>
+        </div>
+
+        <div class="md:col-span-4">
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">Navigation</p>
+          <ul class="space-y-2 text-sm text-muted">
+            <li><a href="#showcase" class="hover:text-ink">Interactive Showcase</a></li>
+            <li><a href="#difference" class="hover:text-ink">Why PrimeXWeb</a></li>
+            <li><a href="#packages" class="hover:text-ink">Starter Packages (₹)</a></li>
+            <li><a href="#estimator" class="hover:text-ink">Quote Estimator</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3">
+          <p class="font-mono text-xs uppercase tracking-widest text-gold mb-3">Direct Desk &amp; Legal</p>
+          <ul class="space-y-2 text-sm text-muted">
+            <li><a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer" class="hover:text-ink">Telegram (@PrimeXAtharva)</a></li>
+            <li><a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer" class="hover:text-ink">Instagram (@lov.athu_18)</a></li>
+            <li><a href="/privacy.html" class="hover:text-ink">Privacy Policy</a></li>
+            <li><a href="/terms.html" class="hover:text-ink">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
       </div>
 
-      <div class="flex items-center gap-6">
-        <a href="/privacy.html" class="hover:text-ink transition-colors">Privacy Policy</a>
-        <a href="/terms.html" class="hover:text-ink transition-colors">Terms &amp; Conditions</a>
-        <a href="https://t.me/PrimeXAtharva" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Telegram</a>
-        <a href="https://instagram.com/lov.athu_18" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">Instagram</a>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+        <p>© 2026 PrimeXWeb. All rights reserved.</p>
+        <p class="font-mono text-[11px]">Built clean • Hosted on Global Edge</p>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts: Lenis Smooth Scroll, AOS, Lucide Icons -->
+  <!-- Scripts -->
   <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <script>
-    // Initialize Lucide icons with refined 1.5px stroke
     lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
-
-    // Initialize AOS
     AOS.init({ once: true, duration: 650, easing: 'ease-out-cubic' });
 
-    // Initialize Lenis smooth scroll
     const lenis = new Lenis({ duration: 1.1, smoothWheel: true });
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
+    function raf(time) { lenis.raf(time); requestAnimationFrame(raf); }
     requestAnimationFrame(raf);
 
-    // Interactive Studio Concept Switcher
-    const concepts = {
+    // Interactive Mini-Websites inside Showcase Frame
+    const demos = {
       creator: {
-        url: 'aarav-creates.pages.dev',
-        tag: 'CREATOR & BIO IDENTITY',
-        title: 'Aarav Verma — Tech & Gear Reviewer',
-        desc: 'Minimal ivory profile card replacing cluttered link trees with sponsored gear kits, YouTube highlights, and direct brand collaboration booking.',
-        pills: ['Fast Mobile Load (<0.4s)', 'Direct Brand Collab CTA', 'Zero Ad Clutter']
+        url: 'https://aarav-creates.pages.dev',
+        html: `
+          <div class="max-w-3xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-gold">Tech &amp; Gear Creator</span>
+                <h3 class="font-serif text-3xl font-semibold mt-1">Aarav Verma</h3>
+                <p class="text-xs text-muted mt-1">Minimalist desk setups, mobile photography &amp; honest tech reviews.</p>
+              </div>
+              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Creator%20site%20like%20Aarav%20Verma's%20demo." target="_blank" rel="noopener noreferrer"
+                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹499)</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <span class="font-mono text-[10px] text-gold">01 / YOUTUBE</span>
+                <p class="font-serif text-lg font-semibold mt-1">Latest Camera Rig</p>
+                <p class="text-xs text-muted mt-1">Full gear list &amp; LUT pack</p>
+              </div>
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <span class="font-mono text-[10px] text-gold">02 / COLLABS</span>
+                <p class="font-serif text-lg font-semibold mt-1">Brand Media Kit</p>
+                <p class="text-xs text-muted mt-1">Reach stats &amp; sponsorship rates</p>
+              </div>
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <span class="font-mono text-[10px] text-gold">03 / COMMUNITY</span>
+                <p class="font-serif text-lg font-semibold mt-1">Telegram Channel</p>
+                <p class="text-xs text-muted mt-1">Daily wallpaper &amp; setup drops</p>
+              </div>
+            </div>
+          </div>`
       },
-      local: {
-        url: 'saffron-roast.pages.dev',
-        tag: 'LOCAL CAFÉ & BOUTIQUE',
-        title: 'Saffron & Stone Artisanal Bakery',
-        desc: 'Warm editorial menu layout featuring signature items, Google Maps directions, festive hamper pre-orders, and one-tap WhatsApp ordering.',
-        pills: ['Interactive Menu Grid', 'Google Maps Integration', 'WhatsApp Order Flow']
+      cafe: {
+        url: 'https://saffron-stone.pages.dev',
+        html: `
+          <div class="max-w-3xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-gold">Artisanal Bakery &amp; Café</span>
+                <h3 class="font-serif text-3xl font-semibold mt-1">Saffron &amp; Stone</h3>
+                <p class="text-xs text-muted mt-1">Small-batch sourdough, single-origin filter coffee &amp; custom celebration cakes.</p>
+              </div>
+              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Business%20site%20like%20Saffron%20%26%20Stone." target="_blank" rel="noopener noreferrer"
+                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹1,499)</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+              <div class="bg-white border border-line p-4 rounded-xl flex justify-between items-center">
+                <div>
+                  <p class="font-serif text-lg font-semibold">Cardamom Brioche Loaf</p>
+                  <p class="text-xs text-muted">Baked fresh every morning at 8 AM</p>
+                </div>
+                <span class="font-mono text-xs font-medium text-goldDark">₹320</span>
+              </div>
+              <div class="bg-white border border-line p-4 rounded-xl flex justify-between items-center">
+                <div>
+                  <p class="font-serif text-lg font-semibold">Chikmagalur Cold Brew</p>
+                  <p class="text-xs text-muted">18-hour slow steep, dark cacao notes</p>
+                </div>
+                <span class="font-mono text-xs font-medium text-goldDark">₹210</span>
+              </div>
+            </div>
+          </div>`
       },
-      agency: {
-        url: 'verve-coaching.pages.dev',
-        tag: 'CONSULTING & COACHING',
-        title: 'Verve Career & Design Mentorship',
-        desc: 'Structured multi-section authority page with program syllabus, clear ₹ fee breakdown, FAQ accordion, and direct Telegram consultation booking.',
-        pills: ['Editorial Typography', 'Clear ₹ Fee Structure', 'SEO & Social Meta Ready']
+      studio: {
+        url: 'https://verve-mentors.pages.dev',
+        html: `
+          <div class="max-w-3xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-line">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-gold">Academy &amp; Coaching</span>
+                <h3 class="font-serif text-3xl font-semibold mt-1">Verve Design Mentorship</h3>
+                <p class="text-xs text-muted mt-1">Weekend cohorts teaching UI craft, portfolio building &amp; freelance client acquisition.</p>
+              </div>
+              <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20Studio%20site%20like%20Verve%20Mentorship." target="_blank" rel="noopener noreferrer"
+                 class="btn-gold px-4 py-2 rounded-full text-xs font-medium self-start">Build Similar (₹2,999)</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <p class="font-mono text-[10px] text-gold">MODULE 01</p>
+                <p class="font-serif text-lg font-semibold mt-1">Visual Hierarchy</p>
+                <p class="text-xs text-muted mt-1">Grids, spacing &amp; serif pairings</p>
+              </div>
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <p class="font-mono text-[10px] text-gold">MODULE 02</p>
+                <p class="font-serif text-lg font-semibold mt-1">Live Deployment</p>
+                <p class="text-xs text-muted mt-1">GitHub + edge hosting workflow</p>
+              </div>
+              <div class="bg-white border border-line p-4 rounded-xl">
+                <p class="font-mono text-[10px] text-gold">COHORT FEE</p>
+                <p class="font-serif text-lg font-semibold mt-1">₹2,499 / Seat</p>
+                <p class="text-xs text-muted mt-1">Direct Telegram seat booking</p>
+              </div>
+            </div>
+          </div>`
       }
     };
 
-    function selectConcept(key) {
-      const item = concepts[key];
-      document.getElementById('preview-url').textContent = item.url;
-      document.getElementById('preview-body').innerHTML = `
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7">
-            <span class="font-mono text-xs uppercase tracking-widest text-gold">${item.tag}</span>
-            <h3 class="font-serif text-3xl sm:text-4xl font-semibold mt-2 mb-3 text-ink">${item.title}</h3>
-            <p class="text-sm sm:text-base text-muted leading-relaxed mb-6">${item.desc}</p>
-            <div class="flex flex-wrap gap-2">
-              ${item.pills.map(p => `<span class="px-3 py-1 rounded-full bg-ivory border border-line text-xs text-ink">${p}</span>`).join('')}
-            </div>
-          </div>
-          <div class="lg:col-span-5 bg-ivory border border-line rounded-xl p-6">
-            <div class="flex items-center justify-between border-b border-line pb-3 mb-4">
-              <span class="font-serif font-semibold text-lg">${item.title.split('—')[0]}</span>
-              <span class="w-2 h-2 rounded-full bg-gold"></span>
-            </div>
-            <div class="space-y-2.5 mb-5">
-              <div class="h-3 bg-line/70 rounded w-3/4"></div>
-              <div class="h-3 bg-line/50 rounded w-full"></div>
-              <div class="h-3 bg-line/50 rounded w-5/6"></div>
-            </div>
-            <a href="https://t.me/PrimeXAtharva?text=Hi%20PrimeXWeb!%20I%20want%20a%20website%20similar%20to%20the%20${encodeURIComponent(item.tag)}%20concept."
-               target="_blank" rel="noopener noreferrer"
-               class="btn-gold w-full py-2.5 rounded-lg text-xs font-medium inline-flex items-center justify-center gap-1.5">
-              <span>Request Similar Design</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-      `;
-      lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
-
-      document.querySelectorAll('.concept-tab').forEach(btn => {
-        btn.classList.remove('bg-ink', 'text-ivory', 'border-gold');
-        btn.classList.add('bg-white', 'text-muted', 'border-line');
-        btn.setAttribute('aria-selected', 'false');
+    function setDemo(type) {
+      document.getElementById('demo-address').textContent = demos[type].url;
+      document.getElementById('demo-canvas').innerHTML = demos[type].html;
+      document.querySelectorAll('.demo-btn').forEach(b => {
+        b.classList.remove('bg-ink', 'text-ivory', 'border-ink');
+        b.classList.add('bg-white', 'text-muted', 'border-line');
       });
-      const active = document.getElementById('tab-' + key);
+      const active = document.getElementById('btn-' + type);
       active.classList.remove('bg-white', 'text-muted', 'border-line');
-      active.classList.add('bg-ink', 'text-ivory', 'border-gold');
-      active.setAttribute('aria-selected', 'true');
+      active.classList.add('bg-ink', 'text-ivory', 'border-ink');
     }
 
-    selectConcept('creator');
+    function setViewport(mode) {
+      const frame = document.getElementById('demo-frame');
+      const dBtn = document.getElementById('vp-desktop');
+      const mBtn = document.getElementById('vp-mobile');
+      if (mode === 'mobile') {
+        frame.style.maxWidth = '390px';
+        mBtn.classList.add('bg-alabaster', 'text-ink');
+        mBtn.classList.remove('text-muted');
+        dBtn.classList.remove('bg-alabaster', 'text-ink');
+        dBtn.classList.add('text-muted');
+      } else {
+        frame.style.maxWidth = '100%';
+        dBtn.classList.add('bg-alabaster', 'text-ink');
+        dBtn.classList.remove('text-muted');
+        mBtn.classList.remove('bg-alabaster', 'text-ink');
+        mBtn.classList.add('text-muted');
+      }
+    }
+
+    // Cost Estimator Logic
+    let selectedBasePrice = 1499;
+    let selectedBaseName = 'Business Landing Page';
+
+    function setBase(price, name) {
+      selectedBasePrice = price;
+      selectedBaseName = name;
+      document.querySelectorAll('.est-base').forEach(btn => {
+        if (Number(btn.dataset.price) === price) {
+          btn.classList.remove('border', 'border-line');
+          btn.classList.add('border-2', 'border-gold', 'bg-ivory');
+        } else {
+          btn.classList.remove('border-2', 'border-gold', 'bg-ivory');
+          btn.classList.add('border', 'border-line');
+        }
+      });
+      updateEstimate();
+    }
+
+    function updateEstimate() {
+      let total = selectedBasePrice;
+      const addons = [];
+      document.querySelectorAll('.est-addon:checked').forEach(cb => {
+        total += Number(cb.value);
+        addons.push(cb.dataset.name);
+      });
+      const formatted = '₹' + total.toLocaleString('en-IN');
+      document.getElementById('est-total').textContent = formatted;
+      const addonText = addons.length ? ' + ' + addons.join(', ') : '';
+      document.getElementById('est-summary').textContent =
+        `Selected: ${selectedBaseName}${addonText} • Free Cloudflare Pages hosting & SSL included.`;
+
+      const msg = `Hi PrimeXWeb! I estimated a project: ${selectedBaseName}${addonText} (Total: ${formatted}).`;
+      document.getElementById('est-cta').href = `https://t.me/PrimeXAtharva?text=${encodeURIComponent(msg)}`;
+    }
+
+    setDemo('creator');
   </script>
 </body>
 </html>
